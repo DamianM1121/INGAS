@@ -428,5 +428,20 @@ body.nh-mega-open::before{background:rgba(6,16,33,.45)!important;-webkit-backdro
   var y=document.getElementById('ftYear');if(y)y.textContent=new Date().getFullYear();
 })();
 </script>
+
+<style>
+/* ============ Menú estilo CRAM (pill claro) — igual que el index ============ */
+/* Quita la barra azul con línea amarilla y la convierte en un "pill" gris claro */
+.nh-nav{background:transparent;border-bottom:0}
+.nh-nav>.nh-wrap{background:rgba(15,69,115,.07);border:1px solid var(--border);border-radius:999px;height:54px;padding:0 10px 0 16px;margin:8px auto 10px;box-shadow:none}
+/* Texto e íconos del nav en azul (legibles sobre el pill claro) */
+.nh-links>li>a{color:var(--navy)}
+.nh-links>li>a:hover{background:rgba(15,69,115,.08)}
+.nh-search-btn{color:var(--navy)}
+/* Botón "Menú" oculto por ahora */
+.nh-menu-btn{display:none !important}
+@media(max-width:820px){.nh-nav>.nh-wrap{border-radius:16px}}
+</style>
 </body>
+
 </html>
